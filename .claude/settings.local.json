@@ -1,0 +1,10 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(curl -s https://api.github.com/repos/anthropics/skills/contents/)",
+      "Bash(tree /tmp/anthropic-skills -L 3 --dirsfirst)",
+      "Skill(superpowers:brainstorming)",
+      "Skill(skill-creator)"
+    ]
+  }
+}
