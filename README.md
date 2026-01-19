@@ -1,5 +1,7 @@
 # My Claude Skills
 
+[English](README.md) | [中文](README.zh-CN.md)
+
 Personal collection of Claude skills for daily use. Skills are folders of instructions, scripts, and resources that Claude loads dynamically to improve performance on specialized tasks.
 
 ## Directory Structure
