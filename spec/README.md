@@ -1,5 +1,7 @@
 # Agent Skills Specification
 
+[English](README.md) | [中文](README.zh-CN.md)
+
 The full specification is located at: https://agentskills.io/specification
 
 ## Quick Reference
