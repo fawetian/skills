@@ -17,6 +17,20 @@ skills/
 └── README.md
 ```
 
+## Available Skills
+
+| Skill | Description | Source |
+|-------|-------------|--------|
+| **agent-browser** | Automates browser interactions for web testing, form filling, screenshots, and data extraction. Use when navigating websites, interacting with web pages, filling forms, taking screenshots, testing web applications, or extracting information. | `anthropic/skills` |
+| **code-annotator** | 自动为项目代码添加中文注释，帮助学习和理解代码。分析项目架构、生成学习教程。 | `self` |
+| **code-simplifier** | Simplifies and refines code for clarity, consistency, and maintainability while preserving all functionality. Focuses on recently modified code unless instructed otherwise. | `anthropic/skills` |
+| **connect** | Connect Claude to any app. Send emails, create issues, post messages, update databases - take real actions across Gmail, Slack, GitHub, Notion, and 1000+ services. | `anthropic/skills` |
+| **doc-coauthoring** | Guide users through a structured workflow for co-authoring documentation. Use when writing documentation, proposals, technical specs, decision docs, or similar structured content. | `anthropic/skills` |
+| **mcp-builder** | Guide for creating high-quality MCP (Model Context Protocol) servers that enable LLMs to interact with external services through well-designed tools. | `anthropic/skills` |
+| **planning-with-files** | Implements Manus-style file-based planning for complex tasks. Creates task_plan.md, findings.md, and progress.md. Use for complex multi-step tasks, research projects, or any task requiring >5 tool calls. | `self` |
+| **product-requirements** | Interactive Product Owner skill for requirements gathering, analysis, and PRD generation. Triggers when users request product requirements, feature specification, PRD creation. | `anthropic/skills` |
+| **skill-creator** | Guide for creating effective skills that extend Claude's capabilities with specialized knowledge, workflows, or tool integrations. | `anthropic/skills` |
+
 ## Skill Sources
 
 Skills in this repository come from various sources:
