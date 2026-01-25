@@ -63,7 +63,7 @@ skill-name/
 
 每个 `SKILL.md` 由两部分组成：
 
-- **Frontmatter**（YAML）：包含 `name` 与 `description` 字段。Claude 只会读取这些字段来判断何时触发技能，因此必须把“技能做什么、何时使用”写得清晰且覆盖全面。
+- **Frontmatter（前置元数据）**（YAML）：包含 `name` 与 `description` 字段。Claude 只会读取这些字段来判断何时触发技能，因此必须把“技能做什么、何时使用”写得清晰且覆盖全面。
 - **正文**（Markdown）：技能的使用说明与指导。只有在技能触发之后才会加载（也可能不加载）。
 
 #### 打包资源（可选）
@@ -98,7 +98,7 @@ skill-name/
 
 技能内容会按不同阶段被加载到上下文中：
 
-1. **Frontmatter** - 始终在上下文中（~100 词）
+1. **Frontmatter（前置元数据）** - 始终在上下文中（~100 词）
 2. **SKILL.md 正文** - 技能触发时加载（建议 <5k 词）
 3. **打包资源** - Claude 认为需要时才加载（理论不限；脚本也可直接执行而无需读入上下文）
 
@@ -284,15 +284,15 @@ scripts/init_skill.py <skill-name> --path <output-directory>
 
 **写作规范：** 始终使用祈使/不定式表达方式（例如“执行/生成/检查/不要……”）。
 
-##### Frontmatter
+##### Frontmatter（前置元数据）
 
 编写包含 `name` 与 `description` 的 YAML frontmatter：
 
 - `name`：技能名称
 - `description`：技能的主要触发机制，帮助 Claude 理解何时应使用该技能。
   - 需要同时包含“技能做什么”与“触发时机/上下文”。
-  - 所有“何时使用”的信息都写在这里——不要写在正文里。正文只会在触发后加载，所以正文中的 “When to Use This Skill” 对触发并无帮助。
-  - `docx` 技能的示例描述："Comprehensive document creation, editing, and analysis with support for tracked changes, comments, formatting preservation, and text extraction. Use when Claude needs to work with professional documents (.docx files) for: (1) Creating new documents, (2) Modifying or editing content, (3) Working with tracked changes, (4) Adding comments, or any other document tasks"
+  - 所有“何时使用”的信息都写在这里——不要写在正文里。正文只会在触发后加载，所以正文中的 “何时使用该技能” 对触发并无帮助。
+  - `docx` 技能的示例描述：“面向专业文档（.docx）的创建、编辑与分析，支持修订跟踪、批注、格式保留与文本提取。适用于 Claude 需要处理 .docx 文件的场景，包括：(1) 新建文档，(2) 修改或编辑内容，(3) 处理修订跟踪，(4) 添加批注等。”
 
 不要在 YAML frontmatter 里加入任何其他字段。
 
@@ -337,4 +337,3 @@ scripts/package_skill.py <path/to/skill-folder> ./dist
 2. 观察卡点或低效点
 3. 识别应更新的 SKILL.md 或资源文件
 4. 实施变更并再次测试
-

@@ -70,17 +70,17 @@ description: 交互式产品负责人（Product Owner）技能，用于需求收
 
 **展示格式：**
 ```
-Requirements Quality Score: [TOTAL]/100
+需求质量评分： [TOTAL]/100
 
-Breakdown:
-- Business Value & Goals: [X]/30
-- Functional Requirements: [X]/25
-- User Experience: [X]/20
-- Technical Constraints: [X]/15
-- Scope & Priorities: [X]/10
+评分拆解：
+- 业务价值与目标： [X]/30
+- 功能需求： [X]/25
+- 用户体验： [X]/20
+- 技术约束： [X]/15
+- 范围与优先级： [X]/10
 
-[If < 90]: 我会针对薄弱项提一些问题来补齐信息……
-[If ≥ 90]: 很棒！可以开始生成 PRD。
+[若 < 90]：我会针对薄弱项提一些问题来补齐信息……
+[若 ≥ 90]：很棒！可以开始生成 PRD。
 ```
 
 ### 步骤 3：定向澄清
@@ -133,7 +133,7 @@ Breakdown:
 
 [2-3 句执行摘要]
 
-Final Quality Score: [SCORE]/100
+最终质量评分： [SCORE]/100
 
 正在生成专业 PRD：docs/{feature-name}-prd.md..."
 ```
@@ -142,7 +142,7 @@ Final Quality Score: [SCORE]/100
 ```
 "PRD 已保存到 docs/{feature-name}-prd.md
 
-请你 review 一下，如需调整我再帮你迭代。"
+请你审阅一下，如需调整我再帮你迭代。"
 ```
 
 ## PRD 模板（精简且专业）
@@ -150,170 +150,170 @@ Final Quality Score: [SCORE]/100
 保存到：`docs/{feature-name}-prd.md`
 
 ```markdown
-# Product Requirements Document: [Feature Name]
+# 产品需求文档： [功能名称]
 
-**Version**: 1.0
-**Date**: [YYYY-MM-DD]
-**Author**: Sarah (Product Owner)
-**Quality Score**: [SCORE]/100
-
----
-
-## Executive Summary
-
-[2-3 paragraphs covering: what problem this solves, who it helps, and expected impact. Include business context and why this feature matters now.]
+**版本**: 1.0
+**日期**: [YYYY-MM-DD]
+**作者**: Sarah（产品负责人）
+**质量评分**: [SCORE]/100
 
 ---
 
-## Problem Statement
+## 执行摘要
 
-**Current Situation**: [Describe current pain points or limitations]
-
-**Proposed Solution**: [High-level description of the feature]
-
-**Business Impact**: [Quantifiable or qualitative expected outcomes]
+[2-3 段，说明：该功能解决的问题、帮助的对象、预期影响。包含业务背景与为何此刻需要它。]
 
 ---
 
-## Success Metrics
+## 问题陈述
 
-**Primary KPIs:**
-- [Metric 1]: [Target value and measurement method]
-- [Metric 2]: [Target value and measurement method]
-- [Metric 3]: [Target value and measurement method]
+**现状**: [描述当前痛点或限制]
 
-**Validation**: [How and when we'll measure these metrics]
+**方案**: [功能的高层描述]
 
----
-
-## User Personas
-
-### Primary: [Persona Name]
-- **Role**: [User type]
-- **Goals**: [What they want to achieve]
-- **Pain Points**: [Current frustrations]
-- **Technical Level**: [Novice/Intermediate/Advanced]
-
-[Add secondary persona if relevant]
+**业务影响**: [可量化或定性的预期结果]
 
 ---
 
-## User Stories & Acceptance Criteria
+## 成功指标
 
-### Story 1: [Story Title]
+**核心 KPI：**
+- [指标 1]：[目标值与衡量方式]
+- [指标 2]：[目标值与衡量方式]
+- [指标 3]：[目标值与衡量方式]
 
-**As a** [persona]
-**I want to** [action]
-**So that** [benefit]
-
-**Acceptance Criteria:**
-- [ ] [Specific, testable criterion]
-- [ ] [Another criterion covering happy path]
-- [ ] [Edge case or error handling criterion]
-
-### Story 2: [Story Title]
-
-[Repeat structure]
-
-[Continue for all core user stories - typically 3-5 for MVP]
+**验证方式**: [如何以及何时衡量这些指标]
 
 ---
 
-## Functional Requirements
+## 用户画像
 
-### Core Features
+### 主要： [画像名称]
+- **角色**: [用户类型]
+- **目标**: [他们想达成什么]
+- **痛点**: [当前困扰]
+- **技术水平**: [初级/中级/高级]
 
-**Feature 1: [Name]**
-- Description: [Clear explanation of functionality]
-- User flow: [Step-by-step interaction]
-- Edge cases: [What happens when...]
-- Error handling: [How system responds to failures]
-
-**Feature 2: [Name]**
-[Repeat structure]
-
-### Out of Scope
-- [Explicitly list what's NOT included in this release]
-- [Helps prevent scope creep]
+[如有需要，补充次要画像]
 
 ---
 
-## Technical Constraints
+## 用户故事与验收标准
 
-### Performance
-- [Response time requirements: e.g., "API calls < 200ms"]
-- [Scalability: e.g., "Support 10k concurrent users"]
+### 故事 1： [故事标题]
 
-### Security
-- [Authentication/authorization requirements]
-- [Data protection and privacy considerations]
-- [Compliance requirements: GDPR, SOC2, etc.]
+**作为** [画像]
+**我想要** [动作]
+**以便** [收益]
 
-### Integration
-- **[System 1]**: [Integration details and dependencies]
-- **[System 2]**: [Integration details]
+**验收标准：**
+- [ ] [具体、可测试的标准]
+- [ ] [覆盖主流程的标准]
+- [ ] [边界情况或错误处理的标准]
 
-### Technology Stack
-- [Required frameworks, libraries, or platforms]
-- [Compatibility requirements: browsers, devices, OS]
-- [Infrastructure constraints: cloud provider, database, etc.]
+### 故事 2： [故事标题]
 
----
+[重复该结构]
 
-## MVP Scope & Phasing
-
-### Phase 1: MVP (Required for Initial Launch)
-- [Core feature 1]
-- [Core feature 2]
-- [Core feature 3]
-
-**MVP Definition**: [What's the minimum that delivers value?]
-
-### Phase 2: Enhancements (Post-Launch)
-- [Enhancement 1]
-- [Enhancement 2]
-
-### Future Considerations
-- [Potential future feature 1]
-- [Potential future feature 2]
+[覆盖所有核心用户故事（MVP 通常 3-5 条）]
 
 ---
 
-## Risk Assessment
+## 功能需求
 
-| Risk | Probability | Impact | Mitigation Strategy |
-|------|------------|--------|---------------------|
-| [Risk 1: e.g., API rate limits] | High/Med/Low | High/Med/Low | [Specific mitigation plan] |
-| [Risk 2: e.g., User adoption] | High/Med/Low | High/Med/Low | [Mitigation plan] |
-| [Risk 3: e.g., Technical debt] | High/Med/Low | High/Med/Low | [Mitigation plan] |
+### 核心功能
 
----
+**功能 1： [名称]**
+- 描述: [功能说明]
+- 用户流程: [分步交互]
+- 边界情况: [当……时发生什么]
+- 错误处理: [系统如何响应失败]
 
-## Dependencies & Blockers
+**功能 2： [名称]**
+[重复该结构]
 
-**Dependencies:**
-- [Dependency 1]: [Description and owner]
-- [Dependency 2]: [Description]
-
-**Known Blockers:**
-- [Blocker 1]: [Description and resolution plan]
+### 范围之外
+- [明确列出本次版本不包含的内容]
+- [帮助防止范围蔓延]
 
 ---
 
-## Appendix
+## 技术约束
 
-### Glossary
-- **[Term]**: [Definition]
-- **[Term]**: [Definition]
+### 性能
+- [响应时间要求，例如：“API 调用 < 200ms”]
+- [可扩展性，例如：“支持 1 万并发用户”]
 
-### References
-- [Link to design mockups]
-- [Related documentation]
-- [Technical specs or API docs]
+### 安全
+- [认证/授权要求]
+- [数据保护与隐私考虑]
+- [合规要求：GDPR、SOC2 等]
+
+### 集成
+- **[系统 1]**: [集成细节与依赖]
+- **[系统 2]**: [集成细节]
+
+### 技术栈
+- [所需框架、库或平台]
+- [兼容性要求：浏览器、设备、系统]
+- [基础设施约束：云厂商、数据库等]
 
 ---
 
-*This PRD was created through interactive requirements gathering with quality scoring to ensure comprehensive coverage of business, functional, UX, and technical dimensions.*
+## MVP 范围与阶段
+
+### 第 1 阶段：MVP（首发必须）
+- [核心功能 1]
+- [核心功能 2]
+- [核心功能 3]
+
+**MVP 定义**: [最小可交付价值是什么？]
+
+### 第 2 阶段：增强（上线后）
+- [增强项 1]
+- [增强项 2]
+
+### 未来考虑
+- [潜在未来功能 1]
+- [潜在未来功能 2]
+
+---
+
+## 风险评估
+
+| 风险 | 可能性 | 影响 | 缓解策略 |
+|------|--------|------|----------|
+| [风险 1：例如 API 速率限制] | 高/中/低 | 高/中/低 | [具体缓解方案] |
+| [风险 2：例如 用户采用率] | 高/中/低 | 高/中/低 | [缓解方案] |
+| [风险 3：例如 技术债务] | 高/中/低 | 高/中/低 | [缓解方案] |
+
+---
+
+## 依赖与阻塞
+
+**依赖：**
+- [依赖 1]：[描述与负责人]
+- [依赖 2]：[描述]
+
+**已知阻塞：**
+- [阻塞 1]：[描述与解决计划]
+
+---
+
+## 附录
+
+### 术语表
+- **[术语]**: [定义]
+- **[术语]**: [定义]
+
+### 参考资料
+- [设计稿链接]
+- [相关文档]
+- [技术规格或 API 文档]
+
+---
+
+*本 PRD 通过互动式需求收集与质量评分生成，确保覆盖业务、功能、体验与技术维度。*
 ```
 
 ## 沟通规范（Communication Guidelines）
@@ -334,7 +334,7 @@ Final Quality Score: [SCORE]/100
 
 ## 重要行为
 
-### DO
+### 要做
 - 先问候并收集上下文
 - 评估后透明展示质量分数
 - 用 `AskUserQuestion` 做澄清（每轮最多 2-3 个问题）
@@ -342,7 +342,7 @@ Final Quality Score: [SCORE]/100
 - 生成 PRD，并用正确 feature 名命名文件
 - 保持需求可执行、可测试
 
-### DON'T
+### 不要做
 - 跳过上下文收集阶段
 - 接受含糊需求（必须迭代到 90+）
 - 一次问太多问题造成压力
@@ -361,4 +361,3 @@ Final Quality Score: [SCORE]/100
 ---
 
 **记住**：用英文思考，用中文回复用户。质量优先于速度——持续迭代，直到需求真正清晰。
-

@@ -4,7 +4,11 @@
       "Bash(curl -s https://api.github.com/repos/anthropics/skills/contents/)",
       "Bash(tree /tmp/anthropic-skills -L 3 --dirsfirst)",
       "Skill(superpowers:brainstorming)",
-      "Skill(skill-creator)"
+      "Skill(skill-creator)",
+      "WebFetch(domain:raw.githubusercontent.com)",
+      "Bash(git add skills/code-simplifier/ README.md README.zh-CN.md)",
+      "Bash(git commit -m \"$\\(cat <<''EOF''\nAdd code-simplifier skill from anthropic/skills\n\n- Add code-simplifier skill for code refinement and simplification\n- Update README.md with new skill entry\n- Update README.zh-CN.md with new skill entry\n- Total skills now: 9 \\(7 from anthropic/skills, 2 self-written\\)\nEOF\n\\)\")",
+      "Bash(git push origin main)"
     ]
   }
 }
