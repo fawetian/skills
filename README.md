@@ -22,7 +22,7 @@ skills/
 | Skill | Description | Source |
 |-------|-------------|--------|
 | **agent-browser** | Automates browser interactions for web testing, form filling, screenshots, and data extraction. Use when navigating websites, interacting with web pages, filling forms, taking screenshots, testing web applications, or extracting information. | `anthropic/skills` |
-| **code-annotator** | 自动为项目代码添加中文注释，帮助学习和理解代码。分析项目架构、生成学习教程。 | `self` |
+| **code-annotator** | Automatically adds Chinese annotations to project code to aid learning and understanding. Analyzes the project architecture and generates a learning guide. | `self` |
 | **code-review** | Automated code review for pull requests using multiple specialized agents with confidence-based scoring. | `anthropics/claude-plugins-official` |
 | **code-simplifier** | Simplifies and refines code for clarity, consistency, and maintainability while preserving all functionality. Focuses on recently modified code unless instructed otherwise. | `anthropics/claude-plugins-official` |
 | **commit-commands** | Streamline your git workflow with simple commands for committing, pushing, and creating pull requests. | `anthropics/claude-plugins-official` |
